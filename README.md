@@ -98,6 +98,21 @@ A full-stack management platform for a violin studio that automates the entire l
 
 <br/>
 
+### 🌐 ATW Technologies & Forensics — Landing Page
+
+A marketing website I designed and built for **ATW Technologies & Forensics**, presenting the company's services and products with a clean, responsive layout and a working contact form.
+
+<div align="center">
+  <img src="./assets/atw.png" alt="ATW Technologies & Forensics Website" width="100%"/>
+</div>
+
+**Built with:**
+- `Next.js (App Router) & React` (Frontend)
+- `TypeScript` (Type safety)
+- `Resend` (Contact form email delivery)
+
+<br/>
+
 ### Enterprise CRM System with AI Intelligence
 
 A modern, full-stack Customer Relationship Management (CRM) system with integrated AI agents for sales automation, lead scoring, and forecasting. This is a production-ready CRM system designed for modern sales teams.
