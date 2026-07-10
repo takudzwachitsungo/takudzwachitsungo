@@ -75,6 +75,29 @@ A full-stack crowdsourcing marketplace connecting **requesters** (clients who po
 
 ## 📂 Other Projects
 
+### 🎻 Violin Studio — Studio Management Platform
+
+A full-stack management platform for a violin studio that automates the entire lesson lifecycle — booking, multi-location scheduling, payments, attendance, lesson records, and student progress tracking. Built as a modular monolith with an automated booking flow (a 7-day payment hold that auto-releases the slot if unpaid) and online payments via Paynow (EcoCash / OneMoney / card).
+
+<div align="center">
+  <img src="./assets/violin-studio.png" alt="Violin Studio Platform" width="100%"/>
+</div>
+
+**Key Features:**
+- **Automated Booking Lifecycle:** Book → 7-day payment hold → confirm or auto-release, with double-booking prevention.
+- **Smart Scheduling:** Computed availability across multiple locations from recurring rules and blocked dates.
+- **Payments & Invoicing:** Online payments via Paynow plus admin-marked offline payments, invoices, and instalment plans.
+- **Lessons & Progress:** Attendance, lesson reports, practice tracking, and homework.
+- **Engagement:** Announcements, events & RSVPs, in-app messaging, and instrument inventory & hire.
+
+**Built with:**
+- `Python FastAPI` (Modular monolith backend)
+- `PostgreSQL & SQLAlchemy 2.0 + Alembic` (Database & migrations)
+- `React & TypeScript` (Frontend)
+- `JWT + Google OAuth2 · Paynow · MinIO · APScheduler` (Auth, payments, storage & jobs)
+
+<br/>
+
 ### Enterprise CRM System with AI Intelligence
 
 A modern, full-stack Customer Relationship Management (CRM) system with integrated AI agents for sales automation, lead scoring, and forecasting. This is a production-ready CRM system designed for modern sales teams.
@@ -117,7 +140,7 @@ The platform for izndevs, a community-driven initiative built to empower and con
 A Christian-focused mental health companion application designed to provide holistic, faith-based support. The platform features an AI-driven conversational agent, daily mood and spiritual tracking, and personalized safety planning tools.
 
 <div align="center">
-  <img src="https://i.postimg.cc/y8jp0BRD/Screenshot-2026-02-26-at-11-31-36.png" alt="Dala App Screenshot" width="100%"/>
+  <img src="./assets/dala.png" alt="Dala App Screenshot" width="300"/>
 </div>
 
 **Key Features:**
