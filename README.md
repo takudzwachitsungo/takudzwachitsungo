@@ -8,7 +8,7 @@
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=0e75b6&width=600&lines=Hello%2C+it's+Takudzwa+Chitsungo;Software+Developer;Welcome+To+My+Profile!" alt="Typing Animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=0e75b6&width=600&lines=Hello%2C+it's+Takudzwa+Chitsungo;Software+Developer;Welcome+To+My+Profile!" alt="Typing Animation"/>
 </a>
 
 <!--
@@ -19,6 +19,8 @@
 -->
 
 <!-- About Me Section Inspired by Tayyabadev -->
+> **Full-stack developer building AI-powered products across web, mobile, and microservices.**
+
 ## 👨‍💻 About Me:
 
 - 🔭 I’m currently heavily focused on building **Full Stack Applications** and **Mobile Development**.
@@ -71,7 +73,9 @@ A full-stack crowdsourcing marketplace connecting **requesters** (clients who po
 
 <br/>
 
-### 🚀 Featured Project: Enterprise CRM System with AI Intelligence
+## 📂 Other Projects
+
+### Enterprise CRM System with AI Intelligence
 
 A modern, full-stack Customer Relationship Management (CRM) system with integrated AI agents for sales automation, lead scoring, and forecasting. This is a production-ready CRM system designed for modern sales teams.
 
@@ -94,7 +98,7 @@ A modern, full-stack Customer Relationship Management (CRM) system with integrat
 
 <br/>
 
-### 🚀 Featured Project: izndevs Platform
+### izndevs Platform
 
 The platform for izndevs, a community-driven initiative built to empower and connect developers.
 
@@ -108,7 +112,7 @@ The platform for izndevs, a community-driven initiative built to empower and con
 
 <br/>
 
-### 🚀 Featured Project: Dala - Mental Health & Faith Companion
+### Dala - Mental Health & Faith Companion
 
 A Christian-focused mental health companion application designed to provide holistic, faith-based support. The platform features an AI-driven conversational agent, daily mood and spiritual tracking, and personalized safety planning tools.
 
@@ -127,7 +131,7 @@ A Christian-focused mental health companion application designed to provide holi
 
 <br/>
 
-### 🚀 Featured Project: Finance Tracker
+### Finance Tracker
 
 A modern personal finance tracking application with AI-powered insights and impulse purchase prevention.
 
@@ -153,13 +157,27 @@ A modern personal finance tracking application with AI-powered insights and impu
 
 <br/>
 
+<!-- GitHub Stats Section -->
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=takudzwachitsungo&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=takudzwachitsungo&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=takudzwachitsungo&theme=default&hide_border=true" alt="GitHub Streak"/>
+</div>
+
+<br/>
+
 <!-- Connect Section -->
 ### Connect with me!
 <div>
   <a href="https://www.linkedin.com/in/takudzwachitsungo/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" alt="LinkedIn">
   </a>
-  <a href="mailto:takudzwachitsungo@gmail.com">
+  <a href="mailto:takudzwachitsungo2@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" alt="Email">
   </a>
 
