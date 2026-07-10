@@ -113,6 +113,20 @@ A marketing website I designed and built for **ATW Technologies & Forensics**, p
 
 <br/>
 
+### 🖨️ PrintCircuit — Landing Page
+
+A marketing website I designed and built for **PrintCircuit**, a printing and graphic-design & branding services business — showcasing its services and portfolio with a clean, responsive layout.
+
+<div align="center">
+  <img src="./assets/printcircuit.png" alt="PrintCircuit Website" width="100%"/>
+</div>
+
+**Built with:**
+- `Next.js (App Router) & React` (Frontend)
+- `TypeScript` (Type safety)
+
+<br/>
+
 ### Enterprise CRM System with AI Intelligence
 
 A modern, full-stack Customer Relationship Management (CRM) system with integrated AI agents for sales automation, lead scoring, and forecasting. This is a production-ready CRM system designed for modern sales teams.
