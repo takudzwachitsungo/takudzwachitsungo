@@ -1,70 +1,77 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=header" alt=""/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.png">
+  <img src="./assets/header-light.png" alt="Takudzwa Chitsungo, above a band of chevron stonework like the walls of Great Zimbabwe" width="100%">
+</picture>
 
-# Hi, I'm Takudzwa Chitsungo 👋
+### I build apps and websites for how Zimbabwe actually works.
 
-**Full-stack and mobile developer in Harare, Zimbabwe.** I build products for how people and businesses here actually work: EcoCash and Paynow payments, WhatsApp ordering, and apps that keep working offline.
+That means EcoCash fees, Paynow checkouts, orders over WhatsApp, and apps that keep going when the network doesn't. I'm a full-stack and mobile developer based in Harare.
 
-Mostly **Flutter**, **Next.js / React** and **Python (FastAPI)**, with **Java Spring Boot** on the backend too.
+**[Portfolio](https://takudzwa-portfolio.vercel.app)** &nbsp;&nbsp;&nbsp; **[Resume](https://drive.google.com/file/d/1xw-mrfRhQevyiqHBozHft3sRQwyonWxU/view?usp=drive_link)** &nbsp;&nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/takudzwachitsungo/)** &nbsp;&nbsp;&nbsp; **[Email me](mailto:takudzwachitsungo2@gmail.com)**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white)](https://takudzwa-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/takudzwachitsungo/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:takudzwachitsungo2@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-333333?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1xw-mrfRhQevyiqHBozHft3sRQwyonWxU/view?usp=drive_link)
+## What I'm building now
 
-## 🚀 Recent work
+<a href="https://github.com/takudzwachitsungo/dalafin"><img src="./assets/cover-dalafin.png" alt="Dalafin: Is it worth four hours of your work?" width="100%"></a>
 
-### 💎 [Dalafin](https://github.com/takudzwachitsungo/dalafin): money app for Zimbabwe
+### [Dalafin](https://github.com/takudzwachitsungo/dalafin)
 
-An offline-first mobile app that helps people track their money and spend less on impulse.
+A money app that makes you think before you spend. It shows a price in hours of your own work, adds the EcoCash tariff and 2% IMTT tax you'd really pay, and asks you to wait a day on bigger purchases. It tracks USD cash, EcoCash and bank accounts, and runs fully offline.
 
-- **Works out the real cost of a payment**, including EcoCash tariffs and the 2% IMTT tax
-- **Tracks USD cash, EcoCash (USD/ZiG) and bank accounts** side by side
-- **Slows down impulse buys** by showing a price in hours of work, with a 24-hour pause on bigger purchases
-- **Needs no account or network**: everything in v1 runs on the phone
+Built with Flutter, Riverpod and SQLite.
 
-`Flutter` `Riverpod` `SQLite` `FastAPI` `PostgreSQL`
+## Recent projects
 
-### 🖨️ PrintCircuit: online print shop
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.printcircuit.co.zw"><img src="./assets/cover-printcircuit.png" alt="PrintCircuit homepage" width="100%"></a>
+      <h3>PrintCircuit</h3>
+      <p>Online shop for a Harare print and branding business. Customers browse 80+ products and build a quote. It also comes as an Android app.</p>
+      <p>Next.js, TypeScript, Tailwind CSS</p>
+      <p><a href="https://www.printcircuit.co.zw"><b>Visit the site</b></a> or <a href="https://github.com/takudzwachitsungo/print-circuit">see the code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/cover-violin-studio.png" alt="Violin Studio homepage" width="100%">
+      <h3>Violin Studio</h3>
+      <p>Runs a music studio from booking to progress reports. Unpaid lesson slots free themselves after 7 days, and payments go through Paynow.</p>
+      <p>FastAPI, PostgreSQL, React</p>
+      <p>Private code</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/takudzwachitsungo/dala"><img src="./assets/cover-dala.png" alt="Dala chat screen" width="100%"></a>
+      <h3>Dala</h3>
+      <p>A Christian mental health companion, with AI chat, mood tracking, daily verses and a personal safety plan.</p>
+      <p>FastAPI, React, LangGraph</p>
+      <p><a href="https://github.com/takudzwachitsungo/dala">See the code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/cover-atw.png" alt="ATW Technologies and Forensics homepage" width="100%">
+      <h3>ATW Technologies &amp; Forensics</h3>
+      <p>Website for a Zimbabwean cybersecurity and digital forensics company, covering its products, services and contact form.</p>
+      <p>Next.js, TypeScript, Resend</p>
+      <p>Private code</p>
+    </td>
+  </tr>
+</table>
 
-[**Live site**](https://www.printcircuit.co.zw) · [Code](https://github.com/takudzwachitsungo/print-circuit)
+### Also worth a look
 
-Storefront for a Harare printing and branding business. Customers browse 80+ products and build a quote request. There's also an Android version, built from the same web app.
+- **[Biz Assistant](https://github.com/takudzwachitsungo/biz-whatsapp-assistant)** lets a small business manage products, orders and finances by chatting on WhatsApp.
+- **[iZonehub Makerspace](https://izonedevs.co.zw)** is an innovation hub platform with communities, events and a store. [See the redesign](https://github.com/takudzwachitsungo/izone-redesign).
+- **[Belicia Gourmet](https://github.com/takudzwachitsungo/belicia-web)** is a Harare chef's website, where every order button opens WhatsApp, a call or an email.
+- **[The Email Agent](https://github.com/takudzwachitsungo/the-email-agent)** will draft email replies for you to approve. It's still in design.
+- **Finance Tracker** is a personal finance app with savings goals and spending insights.
 
-<a href="https://www.printcircuit.co.zw"><img src="./assets/printcircuit.png" alt="PrintCircuit homepage" width="100%"/></a>
+## What I work with
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Playwright`
+<table>
+  <tr><td><b>Mobile</b></td><td>Flutter, Dart, Riverpod, SQLite</td></tr>
+  <tr><td><b>Web</b></td><td>Next.js, React, TypeScript, Tailwind CSS</td></tr>
+  <tr><td><b>Backend</b></td><td>Python with FastAPI, Java with Spring Boot, PostgreSQL</td></tr>
+  <tr><td><b>AI</b></td><td>LangGraph, Llama</td></tr>
+  <tr><td><b>Shipping</b></td><td>Docker, AWS, Linux, GitHub Actions</td></tr>
+</table>
 
-### 🎻 Violin Studio: studio management platform
-
-Runs a violin studio's lessons from booking to progress reports.
-
-- **Booking** with a 7-day payment hold that releases the slot if it isn't paid
-- **Scheduling** across several locations, with double-booking prevention
-- **Online payments** through Paynow (EcoCash, OneMoney, card), plus invoices and instalments
-
-<img src="./assets/violin-studio.png" alt="Violin Studio homepage" width="100%"/>
-
-`FastAPI` `PostgreSQL` `React` `TypeScript`
-
-## 📂 More projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [**Belicia Gourmet**](https://github.com/takudzwachitsungo/belicia-web) | Website for a Harare chef: menu, cakes and events, with orders going straight to WhatsApp | Next.js, TypeScript |
-| [**iZonehub Makerspace**](https://izonedevs.co.zw) | Innovation hub platform with communities, events, a store and an admin panel ([redesign code](https://github.com/takudzwachitsungo/izone-redesign)) | React, TypeScript, FastAPI |
-| [**Biz Assistant**](https://github.com/takudzwachitsungo/biz-whatsapp-assistant) | WhatsApp assistant that helps small businesses manage products, orders and finances | LangGraph, Llama 3.3, FastAPI |
-| [**Dala**](https://github.com/takudzwachitsungo/dala) | Christian mental health companion with AI chat, mood tracking and safety plans | FastAPI, React, LangGraph |
-| **ATW Technologies & Forensics** | Company website with a working contact form | Next.js, TypeScript |
-| **Finance Tracker** | Personal finance app with savings goals and spending insights | FastAPI, PostgreSQL |
-
-**Up next:** [The Email Agent](https://github.com/takudzwachitsungo/the-email-agent), an assistant that drafts email replies for you to approve. It's in the design phase.
-
-## 🛠️ Tools I use
-
-<img src="https://skillicons.dev/icons?i=dart,ts,py,java,flutter,react,nextjs,tailwind,fastapi,spring,postgres,docker,aws,linux,git&perline=15" alt="Dart, TypeScript, Python, Java, Flutter, React, Next.js, Tailwind CSS, FastAPI, Spring, PostgreSQL, Docker, AWS, Linux, Git"/>
-
----
-
-**Have a project in mind, or hiring?** [Send me an email](mailto:takudzwachitsungo2@gmail.com).
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=footer" alt=""/>
+**Hiring, or have something you need built?** [Email me](mailto:takudzwachitsungo2@gmail.com) and tell me about it.
